@@ -19,16 +19,16 @@ Module can work with such apache configurations:
 * Apache mod_ruid2 + mod_php
 * Apache + suphp (patched by mod_performance patch) - outdated method
 * Apache + php-fpm (patched by mod_performance patch) - outdated method
-* any apache with php as cgi, cgid, suphp, fascgi, fcgid, php-fpm, lsphp with [php extension](http://wiki.bayrepo.net/ru/modperfext)
+* any apache with php as cgi, cgid, suphp, fascgi, fcgid, php-fpm, lsphp with [php extension](http://docs.putey.net/ru/modperfext)
 
 more info: 
-* RU: [http://wiki.bayrepo.net/ru/modperformance](http://wiki.bayrepo.net/ru/modperformance)
-* EN: [http://wiki.bayrepo.net/en/modperformance](http://wiki.bayrepo.net/en/modperformance)
+* RU: [http://docs.putey.net/ru/modperformance](http://wiki.bayrepo.net/ru/modperformance)
+* EN: [http://docs.putey.net/en/modperformance](http://wiki.bayrepo.net/en/modperformance)
 
 ## How to build
 
-[http://wiki.bayrepo.net/ru/build](http://wiki.bayrepo.net/ru/build)
+[http://docs.putey.net/ru/build](http://docs.putey.net/ru/build)
 
 more info: 
-* RU: [http://wiki.bayrepo.net/ru/modperformance](http://wiki.bayrepo.net/ru/modperformance)
-* EN: [http://wiki.bayrepo.net/en/modperformance](http://wiki.bayrepo.net/en/modperformance)
+* RU: [http://docs.putey.net/ru/modperformance](http://docs.putey.net/ru/modperformance)
+* EN: [http://docs.putey.net/en/modperformance](http://docs.putey.net/en/modperformance)
